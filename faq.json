@@ -1,0 +1,299 @@
+[
+  {
+    "question": "What is StudyBuddy?",
+    "answer": "StudyBuddy is an AI-powered study assistant that helps students organize their study schedule, manage tasks, and get answers to academic questions."
+  },
+  {
+    "question": "Who developed StudyBuddy?",
+    "answer": "StudyBuddy was developed by Harsh Garg as part of the CodeAlpha AI Internship."
+  },
+  {
+    "question": "What is the purpose of StudyBuddy?",
+    "answer": "StudyBuddy helps students stay organized by managing study plans, tracking progress, and providing useful academic assistance."
+  },
+  {
+    "question": "Can I chat with the AI?",
+    "answer": "Yes. StudyBuddy includes an AI chatbot that answers common questions related to the application."
+  },
+  {
+    "question": "How do I create a study plan?",
+    "answer": "Go to the Planner section, add your subjects, choose dates, and save your study schedule."
+  },
+  {
+    "question": "How can I track my progress?",
+    "answer": "The Progress section displays your completed tasks, pending work, and overall study performance."
+  },
+  {
+    "question": "Can I edit my study plan?",
+    "answer": "Yes. You can update or edit your study plan whenever needed."
+  },
+  {
+    "question": "Can I delete a task?",
+    "answer": "Yes. Open the Planner section and choose the delete option next to the task."
+  },
+  {
+    "question": "Can I mark tasks as completed?",
+    "answer": "Yes. Click the Complete button beside a task to update your progress."
+  },
+  {
+    "question": "Can I organize tasks by subject?",
+    "answer": "Yes. Tasks can be grouped according to different subjects."
+  },
+  {
+    "question": "Can I search my tasks?",
+    "answer": "Yes. Use the search option to quickly find tasks by subject or keyword."
+  },
+  {
+    "question": "Can I set reminders?",
+    "answer": "Yes. StudyBuddy allows you to set reminders for assignments, exams, and study sessions."
+  },
+  {
+    "question": "Does StudyBuddy save my data?",
+    "answer": "Yes. Your study information is stored so that it is available the next time you use the application."
+  },
+  {
+    "question": "Is my data secure?",
+    "answer": "Yes. StudyBuddy is designed to keep user data safe and secure."
+  },
+  {
+    "question": "Does StudyBuddy work offline?",
+    "answer": "Some features work offline, but AI-related features require an internet connection."
+  },
+  {
+    "question": "Can I use StudyBuddy on my phone?",
+    "answer": "Yes. StudyBuddy is designed to work on both desktop and mobile devices."
+  },
+  {
+    "question": "Can multiple users use StudyBuddy?",
+    "answer": "Yes. Every user has their own account and personal study data."
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "Click the Forgot Password option on the login page and follow the instructions."
+  },
+  {
+    "question": "Can I change my profile information?",
+    "answer": "Yes. You can update your profile details from the Settings page."
+  },
+  {
+    "question": "Why should I use StudyBuddy?",
+    "answer": "StudyBuddy helps students organize their learning, manage time effectively, and improve productivity."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level programming language that is easy to learn and widely used in web development, AI, automation, and data science."
+  },
+  {
+    "question": "What is Java?",
+    "answer": "Java is an object-oriented programming language used for developing desktop, web, and Android applications."
+  },
+  {
+    "question": "What is C?",
+    "answer": "C is a procedural programming language commonly used for system programming and learning programming fundamentals."
+  },
+  {
+    "question": "What is C++?",
+    "answer": "C++ is an extension of C that supports object-oriented programming and is widely used in software development and competitive programming."
+  },
+  {
+    "question": "What is HTML?",
+    "answer": "HTML stands for HyperText Markup Language and is used to create the structure of web pages."
+  },
+  {
+    "question": "What is CSS?",
+    "answer": "CSS stands for Cascading Style Sheets and is used to style HTML pages."
+  },
+  {
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a programming language that adds interactivity and dynamic behavior to websites."
+  },
+
+  {
+    "question": "What is StudyBuddy?",
+    "answer": "StudyBuddy is an AI-powered study assistant that helps students organize their study schedule, manage tasks, and get answers to academic questions."
+  },
+  {
+    "question": "Who developed StudyBuddy?",
+    "answer": "StudyBuddy was developed by Harsh Garg as part of the CodeAlpha AI Internship."
+  },
+  {
+    "question": "What is the purpose of StudyBuddy?",
+    "answer": "StudyBuddy helps students stay organized by managing study plans, tracking progress, and providing useful academic assistance."
+  },
+  {
+    "question": "Can I chat with the AI?",
+    "answer": "Yes. StudyBuddy includes an AI chatbot that answers common questions related to the application."
+  },
+  {
+    "question": "How do I create a study plan?",
+    "answer": "Go to the Planner section, add your subjects, choose dates, and save your study schedule."
+  },
+  {
+    "question": "How can I track my progress?",
+    "answer": "The Progress section displays your completed tasks, pending work, and overall study performance."
+  },
+  {
+    "question": "Can I edit my study plan?",
+    "answer": "Yes. You can update or edit your study plan whenever needed."
+  },
+  {
+    "question": "Can I delete a task?",
+    "answer": "Yes. Open the Planner section and choose the delete option next to the task."
+  },
+  {
+    "question": "Can I mark tasks as completed?",
+    "answer": "Yes. Click the Complete button beside a task to update your progress."
+  },
+  {
+    "question": "Can I organize tasks by subject?",
+    "answer": "Yes. Tasks can be grouped according to different subjects."
+  },
+  {
+    "question": "Can I search my tasks?",
+    "answer": "Yes. Use the search option to quickly find tasks by subject or keyword."
+  },
+  {
+    "question": "Can I set reminders?",
+    "answer": "Yes. StudyBuddy allows you to set reminders for assignments, exams, and study sessions."
+  },
+  {
+    "question": "Does StudyBuddy save my data?",
+    "answer": "Yes. Your study information is stored so that it is available the next time you use the application."
+  },
+  {
+    "question": "Is my data secure?",
+    "answer": "Yes. StudyBuddy is designed to keep user data safe and secure."
+  },
+  {
+    "question": "Does StudyBuddy work offline?",
+    "answer": "Some features work offline, but AI-related features require an internet connection."
+  },
+  {
+    "question": "Can I use StudyBuddy on my phone?",
+    "answer": "Yes. StudyBuddy is designed to work on both desktop and mobile devices."
+  },
+  {
+    "question": "Can multiple users use StudyBuddy?",
+    "answer": "Yes. Every user has their own account and personal study data."
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "Click the Forgot Password option on the login page and follow the instructions."
+  },
+  {
+    "question": "Can I change my profile information?",
+    "answer": "Yes. You can update your profile details from the Settings page."
+  },
+  {
+    "question": "Why should I use StudyBuddy?",
+    "answer": "StudyBuddy helps students organize their learning, manage time effectively, and improve productivity."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level programming language that is easy to learn and widely used in web development, AI, automation, and data science."
+  },
+  {
+    "question": "What is Java?",
+    "answer": "Java is an object-oriented programming language used for developing desktop, web, and Android applications."
+  },
+  {
+    "question": "What is C?",
+    "answer": "C is a procedural programming language commonly used for system programming and learning programming fundamentals."
+  },
+  {
+    "question": "What is C++?",
+    "answer": "C++ is an extension of C that supports object-oriented programming and is widely used in software development and competitive programming."
+  },
+  {
+    "question": "What is HTML?",
+    "answer": "HTML stands for HyperText Markup Language and is used to create the structure of web pages."
+  },
+  {
+    "question": "What is CSS?",
+    "answer": "CSS stands for Cascading Style Sheets and is used to style HTML pages."
+  },
+  {
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a programming language that adds interactivity and dynamic behavior to websites."
+  },
+  {
+    "question": "How can I improve my coding skills?",
+    "answer": "Practice coding regularly, solve DSA problems, build projects, and read documentation. Consistency is the key to improving programming skills."
+  },
+  {
+    "question": "How should I prepare for coding interviews?",
+    "answer": "Focus on Data Structures and Algorithms, practice coding questions, revise computer science fundamentals, and work on real-world projects."
+  },
+  {
+    "question": "How many hours should I study every day?",
+    "answer": "Studying consistently for 2 to 4 focused hours every day is generally more effective than studying for long hours occasionally."
+  },
+  {
+    "question": "How do I stay motivated while studying?",
+    "answer": "Set small goals, track your progress, take regular breaks, and reward yourself after completing important tasks."
+  },
+  {
+    "question": "How do I manage my time?",
+    "answer": "Create a daily schedule, prioritize important tasks, avoid distractions, and review your progress every evening."
+  },
+  {
+    "question": "Which programming language should I learn first?",
+    "answer": "Python is a great choice for beginners because of its simple syntax. Java is also an excellent option if you're interested in object-oriented programming."
+  },
+  {
+    "question": "How do I prepare for exams?",
+    "answer": "Create a study timetable, revise important topics regularly, solve previous year question papers, and practice numerical problems."
+  },
+  {
+    "question": "Can StudyBuddy help me become a better programmer?",
+    "answer": "Yes. StudyBuddy helps you stay organized, manage study plans, and access useful information, making it easier to improve your programming skills."
+  },
+  {
+    "question": "Where can I practice coding?",
+    "answer": "You can practice coding on platforms like LeetCode, HackerRank, CodeChef, Codeforces, and GeeksforGeeks."
+  },
+  {
+    "question": "Which IDE should I use for Python?",
+    "answer": "Popular Python IDEs include Visual Studio Code, PyCharm, Spyder, and Jupyter Notebook."
+  },
+  {
+    "question": "What is problem solving in programming?",
+    "answer": "Problem solving involves understanding a problem, designing an algorithm, writing code, testing it, and improving its efficiency."
+  },
+  {
+    "question": "Why should I build projects?",
+    "answer": "Projects help you apply programming concepts, strengthen your portfolio, and gain practical development experience."
+  },
+  {
+    "question": "What is competitive programming?",
+    "answer": "Competitive programming involves solving algorithmic problems within time limits to improve logical thinking and coding speed."
+  },
+  {
+    "question": "How can I improve my logical thinking?",
+    "answer": "Practice coding challenges, solve puzzles, learn algorithms, and analyze different approaches to the same problem."
+  },
+  {
+    "question": "What is debugging?",
+    "answer": "Debugging is the process of finding and fixing errors or bugs in a program."
+  },
+  {
+    "question": "What is software development?",
+    "answer": "Software development is the process of designing, building, testing, and maintaining software applications."
+  },
+  {
+    "question": "What is a database?",
+    "answer": "A database is an organized collection of data that can be stored, managed, and retrieved efficiently."
+  },
+  {
+    "question": "What is SQL?",
+    "answer": "SQL stands for Structured Query Language. It is used to store, retrieve, and manage data in relational databases."
+  },
+  {
+    "question": "What is cloud computing?",
+    "answer": "Cloud computing provides computing services such as storage, databases, and servers over the internet instead of local machines."
+  },
+  {
+    "question": "How can I contact StudyBuddy support?",
+    "answer": "For this project, you can contact the developer through the GitHub repository or the contact information provided in the project documentation."
+  }
+]
